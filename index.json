@@ -42,6 +42,67 @@
       ]
     },
     {
+      "id": "nblood",
+      "name": "NBlood",
+      "description": "Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (NBlood/Rednukem/PCExhumed)",
+      "source": "https://github.com/NBlood/NBlood",
+      "version": "r14397",
+      "commit": "af094bfa6b6f29df6ac45ab72138e92ac00ca583",
+      "published": "2026-12-27T19:25:53Z",
+      "release": "https://github.com/kdmn2/myappimages/releases/tag/nblood",
+      "files": [
+        {
+          "name": "NBlood-r14397-x86_64.AppImage",
+          "kind": "appimage",
+          "size": 4803064,
+          "sha256": "079c8f4916152f2b78974a434603c8161fa2b9711e91c4031096a89378e5c0fe",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/nblood/NBlood-r14397-x86_64.AppImage"
+        },
+        {
+          "name": "NBlood-r14397-x86_64.AppImage.zsync",
+          "kind": "zsync",
+          "size": 14304,
+          "sha256": "68a7c70adc67ebce9fe4f9cc5d9bc7d9997c0bb2a05d93a2fcc34a4a6b06fe06",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/nblood/NBlood-r14397-x86_64.AppImage.zsync"
+        },
+        {
+          "name": "PCExhumed-r14397-x86_64.AppImage",
+          "kind": "appimage",
+          "size": 4549112,
+          "sha256": "ac1b2ce6f0f9f9acaef9cb265376f819f702f464750ca70cd8d598a8f520773c",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/nblood/PCExhumed-r14397-x86_64.AppImage"
+        },
+        {
+          "name": "PCExhumed-r14397-x86_64.AppImage.zsync",
+          "kind": "zsync",
+          "size": 13566,
+          "sha256": "1d1ac626076ae1bfad47e14a05a19aeed1f33503519b0e1d390462219035ce5e",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/nblood/PCExhumed-r14397-x86_64.AppImage.zsync"
+        },
+        {
+          "name": "Rednukem-r14397-x86_64.AppImage",
+          "kind": "appimage",
+          "size": 4864504,
+          "sha256": "ddd3586b561f1aa14042bf3a739b45b338676e2c2023ff05c82f7a5289e3e2a7",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/nblood/Rednukem-r14397-x86_64.AppImage"
+        },
+        {
+          "name": "Rednukem-r14397-x86_64.AppImage.zsync",
+          "kind": "zsync",
+          "size": 14488,
+          "sha256": "17ee27f16967892b6f3911270c54ed95de267bb5645f58e90f84985045a05c8e",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/nblood/Rednukem-r14397-x86_64.AppImage.zsync"
+        },
+        {
+          "name": "SHA256SUMS",
+          "kind": "checksums",
+          "size": 604,
+          "sha256": "",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/nblood/SHA256SUMS"
+        }
+      ]
+    },
+    {
       "id": "surrealengine",
       "name": "SurrealEngine",
       "description": "Unreal Engine 1 Reimplementation",

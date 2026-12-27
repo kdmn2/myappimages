@@ -181,6 +181,46 @@
           "url": "https://github.com/kdmn2/myappimages/releases/download/yquake2/SHA256SUMS"
         }
       ]
+    },
+    {
+      "id": "yquake2remaster",
+      "name": "yquake2remaster",
+      "description": "Yamagi Quake II with Q2 Remaster support",
+      "source": "https://github.com/yquake2/yquake2remaster",
+      "version": "8.71RR17-106-g970a32a2",
+      "commit": "970a32a218b4ef9fc32783f048683edd3dd8404c",
+      "published": "2026-12-27T19:42:26Z",
+      "release": "https://github.com/kdmn2/myappimages/releases/tag/yquake2remaster",
+      "files": [
+        {
+          "name": "yquake2remaster-8.71RR17-106-g970a32a2-linux-x86_64.tar.gz",
+          "kind": "archive",
+          "size": 4116333,
+          "sha256": "ff33d7f2d66b729fb8d0083e3b2a1aa9b819672aab63d128209515369f39cbc7",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/yquake2remaster/yquake2remaster-8.71RR17-106-g970a32a2-linux-x86_64.tar.gz"
+        },
+        {
+          "name": "yquake2remaster-8.71RR17-106-g970a32a2-x86_64.AppImage",
+          "kind": "appimage",
+          "size": 4655608,
+          "sha256": "771f2932a56101b925d4f88e9e6e3099a6eb43f4f964e1797738024947958454",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/yquake2remaster/yquake2remaster-8.71RR17-106-g970a32a2-x86_64.AppImage"
+        },
+        {
+          "name": "yquake2remaster-8.71RR17-106-g970a32a2-x86_64.AppImage.zsync",
+          "kind": "zsync",
+          "size": 13922,
+          "sha256": "426259272fb5a463f94da47782f4f10f6d9dfcdf97a0c49105696697030f1b29",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/yquake2remaster/yquake2remaster-8.71RR17-106-g970a32a2-x86_64.AppImage.zsync"
+        },
+        {
+          "name": "SHA256SUMS",
+          "kind": "checksums",
+          "size": 373,
+          "sha256": "",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/yquake2remaster/SHA256SUMS"
+        }
+      ]
     }
   ]
 }

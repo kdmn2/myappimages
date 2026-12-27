@@ -48,28 +48,28 @@
       "source": "https://github.com/dpjudas/SurrealEngine",
       "version": "nightly",
       "commit": "dbd9d7d18104c3268ff18da8f20197d8d74063a1",
-      "published": "2026-12-27T19:01:33Z",
+      "published": "2026-12-27T19:10:45Z",
       "release": "https://github.com/kdmn2/myappimages/releases/tag/surrealengine",
       "files": [
         {
           "name": "SurrealEngine-nightly-linux-x86_64.tar.gz",
           "kind": "archive",
-          "size": 16051731,
-          "sha256": "514a6d363e5f99eeb19bd39fd0c51baa94190844b4ffa4a1f5dc387842a9aa92",
+          "size": 16051520,
+          "sha256": "0aac04fc5b6af8d49d01cca90bf741416aae910d34b3b08d60579908d3330143",
           "url": "https://github.com/kdmn2/myappimages/releases/download/surrealengine/SurrealEngine-nightly-linux-x86_64.tar.gz"
         },
         {
           "name": "SurrealEngine-nightly-x86_64.AppImage",
           "kind": "appimage",
-          "size": 21887480,
-          "sha256": "0245c0a9c152eac6357cb6b38325ce8bc71f46792c256c71773444860b524026",
+          "size": 21969400,
+          "sha256": "6ed4ce1f319b4b435bc79d27604dc08a1cb085d5f49e9812eb2bc15bd71c02e9",
           "url": "https://github.com/kdmn2/myappimages/releases/download/surrealengine/SurrealEngine-nightly-x86_64.AppImage"
         },
         {
           "name": "SurrealEngine-nightly-x86_64.AppImage.zsync",
           "kind": "zsync",
-          "size": 75061,
-          "sha256": "dbea757a06667b6f03d3d24c59f2bb874c763ce768421f958dd998a584789334",
+          "size": 75341,
+          "sha256": "fa4da7e720993ba9bb049bbe9367ae7f8b7148efcd2ecf6f3a79b25aac8ba3d6",
           "url": "https://github.com/kdmn2/myappimages/releases/download/surrealengine/SurrealEngine-nightly-x86_64.AppImage.zsync"
         },
         {

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "apps": [
+    {
+      "id": "surrealengine",
+      "name": "SurrealEngine",
+      "description": "Unreal Engine 1 Reimplementation",
+      "source": "https://github.com/dpjudas/SurrealEngine",
+      "version": "nightly",
+      "commit": "dbd9d7d18104c3268ff18da8f20197d8d74063a1",
+      "published": "2026-12-27T19:01:33Z",
+      "release": "https://github.com/kdmn2/myappimages/releases/tag/surrealengine",
+      "files": [
+        {
+          "name": "SurrealEngine-nightly-linux-x86_64.tar.gz",
+          "kind": "archive",
+          "size": 16051731,
+          "sha256": "514a6d363e5f99eeb19bd39fd0c51baa94190844b4ffa4a1f5dc387842a9aa92",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/surrealengine/SurrealEngine-nightly-linux-x86_64.tar.gz"
+        },
+        {
+          "name": "SurrealEngine-nightly-x86_64.AppImage",
+          "kind": "appimage",
+          "size": 21887480,
+          "sha256": "0245c0a9c152eac6357cb6b38325ce8bc71f46792c256c71773444860b524026",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/surrealengine/SurrealEngine-nightly-x86_64.AppImage"
+        },
+        {
+          "name": "SurrealEngine-nightly-x86_64.AppImage.zsync",
+          "kind": "zsync",
+          "size": 75061,
+          "sha256": "dbea757a06667b6f03d3d24c59f2bb874c763ce768421f958dd998a584789334",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/surrealengine/SurrealEngine-nightly-x86_64.AppImage.zsync"
+        },
+        {
+          "name": "SHA256SUMS",
+          "kind": "checksums",
+          "size": 322,
+          "sha256": "",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/surrealengine/SHA256SUMS"
+        }
+      ]
+    }
+  ]
+}

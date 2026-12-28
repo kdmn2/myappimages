@@ -11,4 +11,4 @@ Made automatically by Compilation Center. `index.json` lists the same for progra
 | [Nugget-Doom](https://github.com/kdmn2/myappimages/releases/tag/nugget-doom) | nugget-doom-6.1.0-65-gc3ee224b | 2026-12-27 | Nugget Doom is a Doom source port forked from Woof! with additional features. |
 | [SurrealEngine](https://github.com/kdmn2/myappimages/releases/tag/surrealengine) | nightly | 2026-12-28 | Unreal Engine 1 Reimplementation |
 | [yquake2](https://github.com/kdmn2/myappimages/releases/tag/yquake2) | QUAKE2_8_81-2-g78f8a415 | 2026-12-27 | The Yamagi Quake II client |
-| [yquake2remaster](https://github.com/kdmn2/myappimages/releases/tag/yquake2remaster) | 8.71RR17-106-g970a32a2 | 2026-12-27 | Yamagi Quake II with Q2 Remaster support |
+| [yquake2remaster](https://github.com/kdmn2/myappimages/releases/tag/yquake2remaster) | 8.71RR17-108-ge8fff2ee | 2026-12-28 | Yamagi Quake II with Q2 Remaster support |

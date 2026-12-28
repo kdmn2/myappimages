@@ -14,4 +14,4 @@ Made automatically by Compilation Center. `index.json` lists the same for progra
 | [SurrealEngine](https://github.com/kdmn2/myappimages/releases/tag/surrealengine) | nightly | 2026-12-28 | Unreal Engine 1 Reimplementation |
 | [UZDoom](https://github.com/kdmn2/myappimages/releases/tag/uzdoom) | 5.1.0-pre-427-g0a74dbdfef | 2026-12-28 | UZDoom is a feature centric port for all Doom engine games, based on GZDoom, adding an advanced renderer and powerful scripting capabilities |
 | [yquake2](https://github.com/kdmn2/myappimages/releases/tag/yquake2) | QUAKE2_8_81-2-g78f8a415 | 2026-12-27 | The Yamagi Quake II client |
-| [yquake2remaster](https://github.com/kdmn2/myappimages/releases/tag/yquake2remaster) | 8.71RR17-108-ge8fff2ee | 2026-12-28 | Yamagi Quake II with Q2 Remaster support |
+| [yquake2remaster](https://github.com/kdmn2/myappimages/releases/tag/yquake2remaster) | 8.71RR17-121-g68150cd4 | 2026-12-28 | Yamagi Quake II with Q2 Remaster support |

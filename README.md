@@ -10,6 +10,7 @@ Made automatically by Compilation Center. `index.json` lists the same for progra
 | [ironwail](https://github.com/kdmn2/myappimages/releases/tag/ironwail) | 0.8.2-8-gd5979e28 | 2026-12-27 | High-performance QuakeSpasm fork |
 | [NBlood](https://github.com/kdmn2/myappimages/releases/tag/nblood) | r14397 | 2026-12-27 | Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (NBlood/Rednukem/PCExhumed) |
 | [Nugget-Doom](https://github.com/kdmn2/myappimages/releases/tag/nugget-doom) | nugget-doom-6.1.0-65-gc3ee224b | 2026-12-27 | Nugget Doom is a Doom source port forked from Woof! with additional features. |
+| [Raze](https://github.com/kdmn2/myappimages/releases/tag/raze) | 1.12pre-26-gfa99ac629 | 2026-12-28 | Build engine port backed by GZDoom tech. Currently supports Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage and Powerslave/Exhumed. |
 | [SurrealEngine](https://github.com/kdmn2/myappimages/releases/tag/surrealengine) | nightly | 2026-12-28 | Unreal Engine 1 Reimplementation |
 | [yquake2](https://github.com/kdmn2/myappimages/releases/tag/yquake2) | QUAKE2_8_81-2-g78f8a415 | 2026-12-27 | The Yamagi Quake II client |
 | [yquake2remaster](https://github.com/kdmn2/myappimages/releases/tag/yquake2remaster) | 8.71RR17-108-ge8fff2ee | 2026-12-28 | Yamagi Quake II with Q2 Remaster support |

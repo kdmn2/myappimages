@@ -324,6 +324,32 @@
       ]
     },
     {
+      "id": "uzdoom",
+      "name": "UZDoom",
+      "description": "UZDoom is a feature centric port for all Doom engine games, based on GZDoom, adding an advanced renderer and powerful scripting capabilities",
+      "source": "https://github.com/UZDoom/UZDoom",
+      "version": "5.1.0-pre-427-g0a74dbdfef",
+      "commit": "0a74dbdfefcdf0b4b83b6fd6ed1f4454ca4a2ea1",
+      "published": "2026-12-28T16:25:09Z",
+      "release": "https://github.com/kdmn2/myappimages/releases/tag/uzdoom",
+      "files": [
+        {
+          "name": "UZDoom-5.1.0-pre-427-g0a74dbdfef-x86_64.AppImage",
+          "kind": "appimage",
+          "size": 51198456,
+          "sha256": "44ed6b669bdaa94cad16f7e4a0d5391d31492d76805a5c1a72c09a7c5f941aaf",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/uzdoom/UZDoom-5.1.0-pre-427-g0a74dbdfef-x86_64.AppImage"
+        },
+        {
+          "name": "SHA256SUMS",
+          "kind": "checksums",
+          "size": 115,
+          "sha256": "",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/uzdoom/SHA256SUMS"
+        }
+      ]
+    },
+    {
       "id": "yquake2",
       "name": "yquake2",
       "description": "The Yamagi Quake II client",

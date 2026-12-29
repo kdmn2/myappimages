@@ -7,7 +7,7 @@ Made automatically by Compilation Center. `index.json` lists the same for progra
 |---|---|---|---|
 | [EDuke32](https://github.com/kdmn2/myappimages/releases/tag/eduke32) | r10676-1ca05156a | 2026-12-28 | The official EDuke32 Git repository: home to the source code to EDuke32, Ion Fury, VoidSW, Mapster32, and related projects based on the Build Engine. |
 | [Helion](https://github.com/kdmn2/myappimages/releases/tag/helion) | nightly-1-gde838397e | 2026-12-28 | A modern fast paced Doom FPS engine |
-| [ironwail](https://github.com/kdmn2/myappimages/releases/tag/ironwail) | 0.8.2-8-gd5979e28 | 2026-12-27 | High-performance QuakeSpasm fork |
+| [ironwail](https://github.com/kdmn2/myappimages/releases/tag/ironwail) | 0.8.2-8-gd5979e28.2 | 2026-12-29 | High-performance QuakeSpasm fork |
 | [NBlood](https://github.com/kdmn2/myappimages/releases/tag/nblood) | r14397 | 2026-12-27 | Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (NBlood/Rednukem/PCExhumed) |
 | [Nugget-Doom](https://github.com/kdmn2/myappimages/releases/tag/nugget-doom) | nugget-doom-6.1.0-65-gc3ee224b | 2026-12-27 | Nugget Doom is a Doom source port forked from Woof! with additional features. |
 | [Raze](https://github.com/kdmn2/myappimages/releases/tag/raze) | 1.12pre-26-gfa99ac629 | 2026-12-28 | Build engine port backed by GZDoom tech. Currently supports Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage and Powerslave/Exhumed. |

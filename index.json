@@ -288,31 +288,31 @@
       "name": "SurrealEngine",
       "description": "Unreal Engine 1 Reimplementation",
       "source": "https://github.com/dpjudas/SurrealEngine",
-      "version": "nightly.2",
-      "commit": "8291c70355447decae5b064380f6c5df20af3738",
-      "published": "2026-12-29T00:13:20Z",
+      "version": "nightly.3",
+      "commit": "a28f71a60824a89d24741f0e4f612373b845100a",
+      "published": "2026-12-29T04:59:39Z",
       "release": "https://github.com/kdmn2/myappimages/releases/tag/surrealengine",
       "files": [
         {
-          "name": "SurrealEngine-nightly.2-linux-x86_64.tar.gz",
+          "name": "SurrealEngine-nightly.3-linux-x86_64.tar.gz",
           "kind": "archive",
-          "size": 19093527,
-          "sha256": "9f52d12b7bdbcd5adccf81fefe7e55bed8b25272279c227daa2f988dc56a23d0",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/surrealengine/SurrealEngine-nightly.2-linux-x86_64.tar.gz"
+          "size": 19113546,
+          "sha256": "9a0d22c21463119f768d818ee8c8afe18a328543e4bfae988918de417bc3c3be",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/surrealengine/SurrealEngine-nightly.3-linux-x86_64.tar.gz"
         },
         {
-          "name": "SurrealEngine-nightly.2-x86_64.AppImage",
+          "name": "SurrealEngine-nightly.3-x86_64.AppImage",
           "kind": "appimage",
-          "size": 18622968,
-          "sha256": "f2dccf788c0ef554648d5aa4666be04c1c9cb4b8306083e2e51269c9c33e4221",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/surrealengine/SurrealEngine-nightly.2-x86_64.AppImage"
+          "size": 18627064,
+          "sha256": "cf8e5dc8a3529d0c6234b35f7b1c4df6edeffeb85717ab6e6f87a2b73e35413c",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/surrealengine/SurrealEngine-nightly.3-x86_64.AppImage"
         },
         {
-          "name": "SurrealEngine-nightly.2-x86_64.AppImage.zsync",
+          "name": "SurrealEngine-nightly.3-x86_64.AppImage.zsync",
           "kind": "zsync",
-          "size": 63907,
-          "sha256": "179fcc02a16f956bcd800658c979c6a575d1102954fc88624b1e90f0d25ba093",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/surrealengine/SurrealEngine-nightly.2-x86_64.AppImage.zsync"
+          "size": 63921,
+          "sha256": "4bf385dfe6630a2fd7a8cdd1eb161240daf187b322886493ac5b8da556c7dd43",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/surrealengine/SurrealEngine-nightly.3-x86_64.AppImage.zsync"
         },
         {
           "name": "SHA256SUMS",

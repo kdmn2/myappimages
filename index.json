@@ -248,36 +248,36 @@
       "name": "Raze",
       "description": "Build engine port backed by GZDoom tech. Currently supports Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage and Powerslave/Exhumed.",
       "source": "https://github.com/ZDoom/Raze",
-      "version": "1.12pre-26-gfa99ac629",
+      "version": "1.12pre-26-gfa99ac629.2",
       "commit": "fa99ac62924d5b2cbb67f46b932bd6acf8952b63",
-      "published": "2026-12-28T15:33:15Z",
+      "published": "2026-12-29T00:38:50Z",
       "release": "https://github.com/kdmn2/myappimages/releases/tag/raze",
       "files": [
         {
-          "name": "Raze-1.12pre-26-gfa99ac629-linux-x86_64.tar.gz",
+          "name": "Raze-1.12pre-26-gfa99ac629.2-linux-x86_64.tar.gz",
           "kind": "archive",
-          "size": 21164710,
-          "sha256": "5fdf3696089d96bfdda555befd0063566a1002647d1f0827dbed01d386fd8ec7",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/raze/Raze-1.12pre-26-gfa99ac629-linux-x86_64.tar.gz"
+          "size": 22472539,
+          "sha256": "f4796aa5b777048e9794883409c86878d040764ef54eb333e500d950ef5e1eb8",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/raze/Raze-1.12pre-26-gfa99ac629.2-linux-x86_64.tar.gz"
         },
         {
-          "name": "Raze-1.12pre-26-gfa99ac629-x86_64.AppImage",
+          "name": "Raze-1.12pre-26-gfa99ac629.2-x86_64.AppImage",
           "kind": "appimage",
-          "size": 22178296,
-          "sha256": "fab9b2060e095e06c60da5a2e6ca8a06f283f17e1ea0c4c9811b3f7a6cacc171",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/raze/Raze-1.12pre-26-gfa99ac629-x86_64.AppImage"
+          "size": 24066552,
+          "sha256": "8c3be5f322b08ccb702791decc759ffe20969f4a793cca907a4f7f53b0d90808",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/raze/Raze-1.12pre-26-gfa99ac629.2-x86_64.AppImage"
         },
         {
-          "name": "Raze-1.12pre-26-gfa99ac629-x86_64.AppImage.zsync",
+          "name": "Raze-1.12pre-26-gfa99ac629.2-x86_64.AppImage.zsync",
           "kind": "zsync",
-          "size": 76065,
-          "sha256": "95d8351d2fff7c27b98551ad46f08c380d38fcc82532fbd9a088e89520e62d16",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/raze/Raze-1.12pre-26-gfa99ac629-x86_64.AppImage.zsync"
+          "size": 82523,
+          "sha256": "1c17bf1c5dbdc5ef6308991664b800b804ee90d52d55d9abc2ca133b8becf521",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/raze/Raze-1.12pre-26-gfa99ac629.2-x86_64.AppImage.zsync"
         },
         {
           "name": "SHA256SUMS",
           "kind": "checksums",
-          "size": 337,
+          "size": 343,
           "sha256": "",
           "url": "https://github.com/kdmn2/myappimages/releases/download/raze/SHA256SUMS"
         }

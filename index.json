@@ -107,36 +107,36 @@
       "name": "ironwail",
       "description": "High-performance QuakeSpasm fork",
       "source": "https://github.com/andrei-drexler/ironwail",
-      "version": "0.8.2-8-gd5979e28",
+      "version": "0.8.2-8-gd5979e28.2",
       "commit": "d5979e289c788f24df5ede727a41386c864ca731",
-      "published": "2026-12-27T19:04:25Z",
+      "published": "2026-12-29T00:14:48Z",
       "release": "https://github.com/kdmn2/myappimages/releases/tag/ironwail",
       "files": [
         {
-          "name": "ironwail-0.8.2-8-gd5979e28-linux-x86_64.tar.gz",
+          "name": "ironwail-0.8.2-8-gd5979e28.2-linux-x86_64.tar.gz",
           "kind": "archive",
-          "size": 655702,
-          "sha256": "53e2f1f0880c0abbf90e8dd4bcf90360913f2e4f262ba71a4509f8e66a444652",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/ironwail/ironwail-0.8.2-8-gd5979e28-linux-x86_64.tar.gz"
+          "size": 6404864,
+          "sha256": "867e83cac7e0f1970c49a2b8f4c4aa35cee1c259463953c47be3717ed60253a1",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/ironwail/ironwail-0.8.2-8-gd5979e28.2-linux-x86_64.tar.gz"
         },
         {
-          "name": "ironwail-0.8.2-8-gd5979e28-x86_64.AppImage",
+          "name": "ironwail-0.8.2-8-gd5979e28.2-x86_64.AppImage",
           "kind": "appimage",
-          "size": 10983928,
-          "sha256": "bee74ad107fcd683a7c31880441e52355083f6a277e1b3b08071ac3c02bcccb5",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/ironwail/ironwail-0.8.2-8-gd5979e28-x86_64.AppImage"
+          "size": 6404600,
+          "sha256": "ead58292bbde4f2912675da76240fa38fc973277d94df5c8446a1e4461e83c11",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/ironwail/ironwail-0.8.2-8-gd5979e28.2-x86_64.AppImage"
         },
         {
-          "name": "ironwail-0.8.2-8-gd5979e28-x86_64.AppImage.zsync",
+          "name": "ironwail-0.8.2-8-gd5979e28.2-x86_64.AppImage.zsync",
           "kind": "zsync",
-          "size": 37803,
-          "sha256": "4239faf85d61ea1fa123de817281bdbf0b480b3368e369201a55c574b637038d",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/ironwail/ironwail-0.8.2-8-gd5979e28-x86_64.AppImage.zsync"
+          "size": 19026,
+          "sha256": "802de4dbc4c5f8b141ed816243d285904415524faf3ff8c7f3cb72be228f7de3",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/ironwail/ironwail-0.8.2-8-gd5979e28.2-x86_64.AppImage.zsync"
         },
         {
           "name": "SHA256SUMS",
           "kind": "checksums",
-          "size": 337,
+          "size": 343,
           "sha256": "",
           "url": "https://github.com/kdmn2/myappimages/releases/download/ironwail/SHA256SUMS"
         }

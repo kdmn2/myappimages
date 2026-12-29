@@ -394,36 +394,36 @@
       "name": "yquake2",
       "description": "The Yamagi Quake II client",
       "source": "https://github.com/yquake2/yquake2",
-      "version": "QUAKE2_8_81-13-g883d4e17",
+      "version": "QUAKE2_8_81-13-g883d4e17.2",
       "commit": "883d4e17912592edbfd51b760e35e64355d5520b",
-      "published": "2026-12-28T19:31:34Z",
+      "published": "2026-12-29T00:28:31Z",
       "release": "https://github.com/kdmn2/myappimages/releases/tag/yquake2",
       "files": [
         {
-          "name": "yquake2-QUAKE2_8_81-13-g883d4e17-linux-x86_64.tar.gz",
+          "name": "yquake2-QUAKE2_8_81-13-g883d4e17.2-linux-x86_64.tar.gz",
           "kind": "archive",
-          "size": 4330949,
-          "sha256": "4ebeeec9230667635e79d404fb9b136208d02ad6376550632867beb16373a8fc",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/yquake2/yquake2-QUAKE2_8_81-13-g883d4e17-linux-x86_64.tar.gz"
+          "size": 8291657,
+          "sha256": "07545904a5b7b363a7c8e3d0321c1c9c5b65cfa58828d010dfd9bcb0e47a904e",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/yquake2/yquake2-QUAKE2_8_81-13-g883d4e17.2-linux-x86_64.tar.gz"
         },
         {
-          "name": "yquake2-QUAKE2_8_81-13-g883d4e17-x86_64.AppImage",
+          "name": "yquake2-QUAKE2_8_81-13-g883d4e17.2-x86_64.AppImage",
           "kind": "appimage",
-          "size": 3803640,
-          "sha256": "3a9c3aff4c446c29f70e577041e8a1f96203c49077c26bb292ea07f1ab02eff2",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/yquake2/yquake2-QUAKE2_8_81-13-g883d4e17-x86_64.AppImage"
+          "size": 8014328,
+          "sha256": "587bf21a718cc9cbe2c37b655aca45d6d961369e83c2085a9ed3115a9fb86dab",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/yquake2/yquake2-QUAKE2_8_81-13-g883d4e17.2-x86_64.AppImage"
         },
         {
-          "name": "yquake2-QUAKE2_8_81-13-g883d4e17-x86_64.AppImage.zsync",
+          "name": "yquake2-QUAKE2_8_81-13-g883d4e17.2-x86_64.AppImage.zsync",
           "kind": "zsync",
-          "size": 11414,
-          "sha256": "204fa24b64ab59ce30208572ee3fa714e28f393fa75ace96f27a42e654159804",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/yquake2/yquake2-QUAKE2_8_81-13-g883d4e17-x86_64.AppImage.zsync"
+          "size": 23754,
+          "sha256": "1208de463b16c608f5f31dd7cfddc93796aa9e53cb3e052872238f7b569354b5",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/yquake2/yquake2-QUAKE2_8_81-13-g883d4e17.2-x86_64.AppImage.zsync"
         },
         {
           "name": "SHA256SUMS",
           "kind": "checksums",
-          "size": 355,
+          "size": 361,
           "sha256": "",
           "url": "https://github.com/kdmn2/myappimages/releases/download/yquake2/SHA256SUMS"
         }

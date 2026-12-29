@@ -147,57 +147,57 @@
       "name": "NBlood",
       "description": "Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (NBlood/Rednukem/PCExhumed)",
       "source": "https://github.com/NBlood/NBlood",
-      "version": "r14397",
+      "version": "r14397.2",
       "commit": "af094bfa6b6f29df6ac45ab72138e92ac00ca583",
-      "published": "2026-12-27T19:25:53Z",
+      "published": "2026-12-29T00:20:56Z",
       "release": "https://github.com/kdmn2/myappimages/releases/tag/nblood",
       "files": [
         {
-          "name": "NBlood-r14397-x86_64.AppImage",
+          "name": "NBlood-r14397.2-x86_64.AppImage",
           "kind": "appimage",
-          "size": 4803064,
-          "sha256": "079c8f4916152f2b78974a434603c8161fa2b9711e91c4031096a89378e5c0fe",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/nblood/NBlood-r14397-x86_64.AppImage"
+          "size": 5274104,
+          "sha256": "545e9d46c1eebaef2bed468fd2ccf72e70ab84dc10f8d9a9e892946a66cf5bbf",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/nblood/NBlood-r14397.2-x86_64.AppImage"
         },
         {
-          "name": "NBlood-r14397-x86_64.AppImage.zsync",
+          "name": "NBlood-r14397.2-x86_64.AppImage.zsync",
           "kind": "zsync",
-          "size": 14304,
-          "sha256": "68a7c70adc67ebce9fe4f9cc5d9bc7d9997c0bb2a05d93a2fcc34a4a6b06fe06",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/nblood/NBlood-r14397-x86_64.AppImage.zsync"
+          "size": 15688,
+          "sha256": "c6ce957a71272259ed26472b4f578e3287f09944d53ff342ffa1605a16f93563",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/nblood/NBlood-r14397.2-x86_64.AppImage.zsync"
         },
         {
-          "name": "PCExhumed-r14397-x86_64.AppImage",
+          "name": "PCExhumed-r14397.2-x86_64.AppImage",
           "kind": "appimage",
-          "size": 4549112,
-          "sha256": "ac1b2ce6f0f9f9acaef9cb265376f819f702f464750ca70cd8d598a8f520773c",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/nblood/PCExhumed-r14397-x86_64.AppImage"
+          "size": 4975096,
+          "sha256": "a90dd8bfe28785a962033f3a66204f01b6b548d1c3edb54e1696cd84b5444ff4",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/nblood/PCExhumed-r14397.2-x86_64.AppImage"
         },
         {
-          "name": "PCExhumed-r14397-x86_64.AppImage.zsync",
+          "name": "PCExhumed-r14397.2-x86_64.AppImage.zsync",
           "kind": "zsync",
-          "size": 13566,
-          "sha256": "1d1ac626076ae1bfad47e14a05a19aeed1f33503519b0e1d390462219035ce5e",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/nblood/PCExhumed-r14397-x86_64.AppImage.zsync"
+          "size": 14818,
+          "sha256": "8dff34bd43537adfdb5b507469e72bdc974e50c079d291f2fc2690727a8936c9",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/nblood/PCExhumed-r14397.2-x86_64.AppImage.zsync"
         },
         {
-          "name": "Rednukem-r14397-x86_64.AppImage",
+          "name": "Rednukem-r14397.2-x86_64.AppImage",
           "kind": "appimage",
-          "size": 4864504,
-          "sha256": "ddd3586b561f1aa14042bf3a739b45b338676e2c2023ff05c82f7a5289e3e2a7",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/nblood/Rednukem-r14397-x86_64.AppImage"
+          "size": 5310968,
+          "sha256": "ab268564f733457de9f6410cec84d478c126b56e52e253174dad2f4b7a381723",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/nblood/Rednukem-r14397.2-x86_64.AppImage"
         },
         {
-          "name": "Rednukem-r14397-x86_64.AppImage.zsync",
+          "name": "Rednukem-r14397.2-x86_64.AppImage.zsync",
           "kind": "zsync",
-          "size": 14488,
-          "sha256": "17ee27f16967892b6f3911270c54ed95de267bb5645f58e90f84985045a05c8e",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/nblood/Rednukem-r14397-x86_64.AppImage.zsync"
+          "size": 15800,
+          "sha256": "debf7763ac65b2636a4667f6cbb417e96f0632ea5c3542ddd5184546f998bc4e",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/nblood/Rednukem-r14397.2-x86_64.AppImage.zsync"
         },
         {
           "name": "SHA256SUMS",
           "kind": "checksums",
-          "size": 604,
+          "size": 616,
           "sha256": "",
           "url": "https://github.com/kdmn2/myappimages/releases/download/nblood/SHA256SUMS"
         }

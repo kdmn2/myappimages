@@ -434,36 +434,36 @@
       "name": "yquake2remaster",
       "description": "Yamagi Quake II with Q2 Remaster support",
       "source": "https://github.com/yquake2/yquake2remaster",
-      "version": "8.71RR17-121-g68150cd4",
+      "version": "8.71RR17-121-g68150cd4.2",
       "commit": "68150cd4ed4232d9c9f4f59d0bf8e0882036ff33",
-      "published": "2026-12-28T19:30:19Z",
+      "published": "2026-12-29T00:24:43Z",
       "release": "https://github.com/kdmn2/myappimages/releases/tag/yquake2remaster",
       "files": [
         {
-          "name": "yquake2remaster-8.71RR17-121-g68150cd4-linux-x86_64.tar.gz",
+          "name": "yquake2remaster-8.71RR17-121-g68150cd4.2-linux-x86_64.tar.gz",
           "kind": "archive",
-          "size": 5482065,
-          "sha256": "85df0da9217cc4c152b767e006e4cba57038114d3a91024f578d8a6e6647942c",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/yquake2remaster/yquake2remaster-8.71RR17-121-g68150cd4-linux-x86_64.tar.gz"
+          "size": 9451018,
+          "sha256": "848d6b20a316017804519bac2c0b9e617f824ddd6e085c2fc53954b569df704b",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/yquake2remaster/yquake2remaster-8.71RR17-121-g68150cd4.2-linux-x86_64.tar.gz"
         },
         {
-          "name": "yquake2remaster-8.71RR17-121-g68150cd4-x86_64.AppImage",
+          "name": "yquake2remaster-8.71RR17-121-g68150cd4.2-x86_64.AppImage",
           "kind": "appimage",
-          "size": 4872696,
-          "sha256": "fecfe7f4aadd1d4891ff84be716c8c14377c1194067ac61106ce0d627aef63c4",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/yquake2remaster/yquake2remaster-8.71RR17-121-g68150cd4-x86_64.AppImage"
+          "size": 9095672,
+          "sha256": "ecb09b658e90ba9a72d81521bb54800fb9f08d17f2ad1ee04c9a3b03060dad70",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/yquake2remaster/yquake2remaster-8.71RR17-121-g68150cd4.2-x86_64.AppImage"
         },
         {
-          "name": "yquake2remaster-8.71RR17-121-g68150cd4-x86_64.AppImage.zsync",
+          "name": "yquake2remaster-8.71RR17-121-g68150cd4.2-x86_64.AppImage.zsync",
           "kind": "zsync",
-          "size": 14558,
-          "sha256": "ab784e5ad63a9904427d820f68fb52fa61fd2b28faf6495dc91174d16a1074b5",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/yquake2remaster/yquake2remaster-8.71RR17-121-g68150cd4-x86_64.AppImage.zsync"
+          "size": 31376,
+          "sha256": "1589a6428841e816a64aa7c6d459b4697b398e22f7418a5e46a7352af5332834",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/yquake2remaster/yquake2remaster-8.71RR17-121-g68150cd4.2-x86_64.AppImage.zsync"
         },
         {
           "name": "SHA256SUMS",
           "kind": "checksums",
-          "size": 373,
+          "size": 379,
           "sha256": "",
           "url": "https://github.com/kdmn2/myappimages/releases/download/yquake2remaster/SHA256SUMS"
         }

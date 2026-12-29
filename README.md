@@ -5,7 +5,7 @@ Made automatically by Compilation Center. `index.json` lists the same for progra
 
 | App | Version | Built | About |
 |---|---|---|---|
-| [EDuke32](https://github.com/kdmn2/myappimages/releases/tag/eduke32) | r10676-1ca05156a | 2026-12-28 | The official EDuke32 Git repository: home to the source code to EDuke32, Ion Fury, VoidSW, Mapster32, and related projects based on the Build Engine. |
+| [EDuke32](https://github.com/kdmn2/myappimages/releases/tag/eduke32) | r10676-1ca05156a.2 | 2026-12-29 | The official EDuke32 Git repository: home to the source code to EDuke32, Ion Fury, VoidSW, Mapster32, and related projects based on the Build Engine. |
 | [Helion](https://github.com/kdmn2/myappimages/releases/tag/helion) | 1.0.0.0-163-ge023bbea9 | 2026-12-29 | A modern fast paced Doom FPS engine |
 | [ironwail](https://github.com/kdmn2/myappimages/releases/tag/ironwail) | 0.8.2-8-gd5979e28.2 | 2026-12-29 | High-performance QuakeSpasm fork |
 | [NBlood](https://github.com/kdmn2/myappimages/releases/tag/nblood) | r14397.2 | 2026-12-29 | Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (NBlood/Rednukem/PCExhumed) |

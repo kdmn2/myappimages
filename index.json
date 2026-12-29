@@ -354,36 +354,36 @@
       "name": "vkQuake2",
       "description": "id Software's Quake 2 v3.21 with mission packs and Vulkan support (Windows, Linux, macOS, FreeBSD, Raspberry Pi 4)",
       "source": "https://github.com/kondrak/vkQuake2",
-      "version": "1.5.10-2-gb987602",
+      "version": "1.5.10-2-gb987602.2",
       "commit": "b987602d4ba301d0eab2fcaf30e56a233197f9b5",
-      "published": "2026-12-28T22:19:19Z",
+      "published": "2026-12-29T00:39:16Z",
       "release": "https://github.com/kdmn2/myappimages/releases/tag/vkquake2",
       "files": [
         {
-          "name": "vkQuake2-1.5.10-2-gb987602-linux-x86_64.tar.gz",
+          "name": "vkQuake2-1.5.10-2-gb987602.2-linux-x86_64.tar.gz",
           "kind": "archive",
-          "size": 3630175,
-          "sha256": "46e8201bbbee1a86836a1557a6471f3a966300ce6502a881d7d379355557ef0c",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/vkquake2/vkQuake2-1.5.10-2-gb987602-linux-x86_64.tar.gz"
+          "size": 3628500,
+          "sha256": "f30b1ab8336e476b51db5bc1875c92bf334cf9a5572f2b33a0263d3fc41866bd",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/vkquake2/vkQuake2-1.5.10-2-gb987602.2-linux-x86_64.tar.gz"
         },
         {
-          "name": "vkQuake2-1.5.10-2-gb987602-x86_64.AppImage",
+          "name": "vkQuake2-1.5.10-2-gb987602.2-x86_64.AppImage",
           "kind": "appimage",
-          "size": 4590072,
-          "sha256": "cc0bbb148179dd8b48441342e5063b7c80b4a1289d55a9e9e5966205ea554940",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/vkquake2/vkQuake2-1.5.10-2-gb987602-x86_64.AppImage"
+          "size": 4401656,
+          "sha256": "d905f4d98d97b139e5b28ec8ffe4a5798cf3ee7d1766e7b720260d7e6c67bd7e",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/vkquake2/vkQuake2-1.5.10-2-gb987602.2-x86_64.AppImage"
         },
         {
-          "name": "vkQuake2-1.5.10-2-gb987602-x86_64.AppImage.zsync",
+          "name": "vkQuake2-1.5.10-2-gb987602.2-x86_64.AppImage.zsync",
           "kind": "zsync",
-          "size": 13706,
-          "sha256": "ef8200107f7b004fca316be2958fd7e6502bc6fd6fee5515a0f2fc224eb34d07",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/vkquake2/vkQuake2-1.5.10-2-gb987602-x86_64.AppImage.zsync"
+          "size": 13158,
+          "sha256": "0973fa328e7d32cc8800696fbc2beba9d1329bf47c46e127168c7b2b154d21a8",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/vkquake2/vkQuake2-1.5.10-2-gb987602.2-x86_64.AppImage.zsync"
         },
         {
           "name": "SHA256SUMS",
           "kind": "checksums",
-          "size": 337,
+          "size": 343,
           "sha256": "",
           "url": "https://github.com/kdmn2/myappimages/releases/download/vkquake2/SHA256SUMS"
         }

@@ -6,57 +6,57 @@
       "name": "EDuke32",
       "description": "The official EDuke32 Git repository: home to the source code to EDuke32, Ion Fury, VoidSW, Mapster32, and related projects based on the Build Engine.",
       "source": "https://voidpoint.io/terminx/eduke32",
-      "version": "r10676-1ca05156a",
+      "version": "r10676-1ca05156a.2",
       "commit": "1ca05156a456ee0a60a6a0cb1c73c814369bea8c",
-      "published": "2026-12-28T14:55:14Z",
+      "published": "2026-12-29T00:35:30Z",
       "release": "https://github.com/kdmn2/myappimages/releases/tag/eduke32",
       "files": [
         {
-          "name": "EDuke32-r10676-1ca05156a-x86_64.AppImage",
+          "name": "EDuke32-r10676-1ca05156a.2-x86_64.AppImage",
           "kind": "appimage",
-          "size": 4737528,
-          "sha256": "795103695d3684a72772d1b6803a8080f26e5f97f854b5ec460b59ed6fdb929d",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/eduke32/EDuke32-r10676-1ca05156a-x86_64.AppImage"
+          "size": 5167608,
+          "sha256": "a39dca9f37b48208ea0ff1800137b4a62bea191d9515f9d8c24903c8cf94a999",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/eduke32/EDuke32-r10676-1ca05156a.2-x86_64.AppImage"
         },
         {
-          "name": "EDuke32-r10676-1ca05156a-x86_64.AppImage.zsync",
+          "name": "EDuke32-r10676-1ca05156a.2-x86_64.AppImage.zsync",
           "kind": "zsync",
-          "size": 14134,
-          "sha256": "922a6e437b10b5c3023ff988687b0d2d838293bea02389c570a8cc10d338f9f6",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/eduke32/EDuke32-r10676-1ca05156a-x86_64.AppImage.zsync"
+          "size": 15398,
+          "sha256": "3eb73f6d3da2febd5f7da33aef1fae951726e510f523cb6aee6b9ee9d6745a8a",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/eduke32/EDuke32-r10676-1ca05156a.2-x86_64.AppImage.zsync"
         },
         {
-          "name": "Mapster32-r10676-1ca05156a-x86_64.AppImage",
+          "name": "Mapster32-r10676-1ca05156a.2-x86_64.AppImage",
           "kind": "appimage",
-          "size": 4397560,
-          "sha256": "b77118309a781eb9f7f276872dd488608a35873c0c549a401440302fa15d2089",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/eduke32/Mapster32-r10676-1ca05156a-x86_64.AppImage"
+          "size": 4827640,
+          "sha256": "6c5e3bca94ee6aabe623239899ce94112b8de9aee072df6457f4e98878214d29",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/eduke32/Mapster32-r10676-1ca05156a.2-x86_64.AppImage"
         },
         {
-          "name": "Mapster32-r10676-1ca05156a-x86_64.AppImage.zsync",
+          "name": "Mapster32-r10676-1ca05156a.2-x86_64.AppImage.zsync",
           "kind": "zsync",
-          "size": 13142,
-          "sha256": "e4402ef08d915afe9d8ef5f1aa1b498ca8afafff4c8e1af5937c455811a3bf3b",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/eduke32/Mapster32-r10676-1ca05156a-x86_64.AppImage.zsync"
+          "size": 14406,
+          "sha256": "dd7171e2ca212fcdbe076135b8ee87e7954d394c71e7d6b16c11ad8b35129097",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/eduke32/Mapster32-r10676-1ca05156a.2-x86_64.AppImage.zsync"
         },
         {
-          "name": "VoidSW-r10676-1ca05156a-x86_64.AppImage",
+          "name": "VoidSW-r10676-1ca05156a.2-x86_64.AppImage",
           "kind": "appimage",
-          "size": 4602360,
-          "sha256": "f1152561dc479e580e725d39a1d7702e4332d42c9d09fb00fd525a341240a6ab",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/eduke32/VoidSW-r10676-1ca05156a-x86_64.AppImage"
+          "size": 5028344,
+          "sha256": "455a2e5750f97465b447c273c191be626a150a99e53680261cca05e829ca09c6",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/eduke32/VoidSW-r10676-1ca05156a.2-x86_64.AppImage"
         },
         {
-          "name": "VoidSW-r10676-1ca05156a-x86_64.AppImage.zsync",
+          "name": "VoidSW-r10676-1ca05156a.2-x86_64.AppImage.zsync",
           "kind": "zsync",
-          "size": 13736,
-          "sha256": "e817eefb64d7dbcb84d30af6b8384b1cd548608ef07f17219c7491ad047bd3e3",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/eduke32/VoidSW-r10676-1ca05156a-x86_64.AppImage.zsync"
+          "size": 14988,
+          "sha256": "41bbf992c6e6b494a804a63be083e758cdd5bfafcea9c2a774c2d4554f48322d",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/eduke32/VoidSW-r10676-1ca05156a.2-x86_64.AppImage.zsync"
         },
         {
           "name": "SHA256SUMS",
           "kind": "checksums",
-          "size": 662,
+          "size": 674,
           "sha256": "",
           "url": "https://github.com/kdmn2/myappimages/releases/download/eduke32/SHA256SUMS"
         }

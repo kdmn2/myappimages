@@ -208,36 +208,36 @@
       "name": "Nugget-Doom",
       "description": "Nugget Doom is a Doom source port forked from Woof! with additional features.",
       "source": "https://github.com/MrAlaux/Nugget-Doom",
-      "version": "nugget-doom-6.1.0-65-gc3ee224b",
+      "version": "nugget-doom-6.1.0-65-gc3ee224b.2",
       "commit": "c3ee224b3dc434b4285cc98f9e8cfd2fb9d7c864",
-      "published": "2026-12-27T19:47:19Z",
+      "published": "2026-12-29T00:32:30Z",
       "release": "https://github.com/kdmn2/myappimages/releases/tag/nugget-doom",
       "files": [
         {
-          "name": "Nugget-Doom-nugget-doom-6.1.0-65-gc3ee224b-linux-x86_64.tar.gz",
+          "name": "Nugget-Doom-nugget-doom-6.1.0-65-gc3ee224b.2-linux-x86_64.tar.gz",
           "kind": "archive",
-          "size": 8790575,
-          "sha256": "e2304dc7ebde0884de481cd79f6fa560c7818063546d8c599a40b5321af1a6a9",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/nugget-doom/Nugget-Doom-nugget-doom-6.1.0-65-gc3ee224b-linux-x86_64.tar.gz"
+          "size": 12755819,
+          "sha256": "0a4c975b61ba596fc42d1ee4df70a8f53f417965429138b036afdb5cfd896ff0",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/nugget-doom/Nugget-Doom-nugget-doom-6.1.0-65-gc3ee224b.2-linux-x86_64.tar.gz"
         },
         {
-          "name": "Nugget-Doom-nugget-doom-6.1.0-65-gc3ee224b-x86_64.AppImage",
+          "name": "Nugget-Doom-nugget-doom-6.1.0-65-gc3ee224b.2-x86_64.AppImage",
           "kind": "appimage",
-          "size": 15911416,
-          "sha256": "3156ec24bdc87651bc51e0f416ed174397519be815ebf4f2a687ffed1baad228",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/nugget-doom/Nugget-Doom-nugget-doom-6.1.0-65-gc3ee224b-x86_64.AppImage"
+          "size": 12753400,
+          "sha256": "5798713c68a1fa287034875ea631c5624e6b7e9b17300426ce9961b43dba1607",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/nugget-doom/Nugget-Doom-nugget-doom-6.1.0-65-gc3ee224b.2-x86_64.AppImage"
         },
         {
-          "name": "Nugget-Doom-nugget-doom-6.1.0-65-gc3ee224b-x86_64.AppImage.zsync",
+          "name": "Nugget-Doom-nugget-doom-6.1.0-65-gc3ee224b.2-x86_64.AppImage.zsync",
           "kind": "zsync",
-          "size": 54677,
-          "sha256": "343e8a78e95254bf8fe26e1448d766fec5bbc1f636a7a648a343a9c56cfeeb70",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/nugget-doom/Nugget-Doom-nugget-doom-6.1.0-65-gc3ee224b-x86_64.AppImage.zsync"
+          "size": 43887,
+          "sha256": "05f86da153dd048b58e09d24295e30fa594c52b85d5425c86bd070fe3aaa4b4a",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/nugget-doom/Nugget-Doom-nugget-doom-6.1.0-65-gc3ee224b.2-x86_64.AppImage.zsync"
         },
         {
           "name": "SHA256SUMS",
           "kind": "checksums",
-          "size": 385,
+          "size": 391,
           "sha256": "",
           "url": "https://github.com/kdmn2/myappimages/releases/download/nugget-doom/SHA256SUMS"
         }

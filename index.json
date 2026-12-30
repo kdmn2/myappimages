@@ -67,31 +67,31 @@
       "name": "Helion",
       "description": "A modern fast paced Doom FPS engine",
       "source": "https://github.com/Helion-Engine/Helion",
-      "version": "1.0.0.0-164-ga9b6ab3d0",
-      "commit": "a9b6ab3d0800aead0a514d5ff48c85e1cc41975f",
-      "published": "2026-12-29T18:06:26Z",
+      "version": "1.0.0.0-165-g19b5498b1",
+      "commit": "19b5498b19054adfc1db91cacc4e82f8e8c6a72c",
+      "published": "2026-12-30T18:09:04Z",
       "release": "https://github.com/kdmn2/myappimages/releases/tag/helion",
       "files": [
         {
-          "name": "Helion-1.0.0.0-164-ga9b6ab3d0-linux-x86_64.tar.gz",
+          "name": "Helion-1.0.0.0-165-g19b5498b1-linux-x86_64.tar.gz",
           "kind": "archive",
-          "size": 49881791,
-          "sha256": "85625ea96801205d9fc76499ee6a4b2da07372db4b0664d3840930515957fd12",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/helion/Helion-1.0.0.0-164-ga9b6ab3d0-linux-x86_64.tar.gz"
+          "size": 49865222,
+          "sha256": "8cdb058fcabb362de24e547f8ceae2d6f2b9f165199fbc161c164f3a2ade08a4",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/helion/Helion-1.0.0.0-165-g19b5498b1-linux-x86_64.tar.gz"
         },
         {
-          "name": "Helion-1.0.0.0-164-ga9b6ab3d0-x86_64.AppImage",
+          "name": "Helion-1.0.0.0-165-g19b5498b1-x86_64.AppImage",
           "kind": "appimage",
-          "size": 47380984,
-          "sha256": "0a1c7fdd133b03c6915e574105e52d791b935be0e0b18c32ed9c15f092812b90",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/helion/Helion-1.0.0.0-164-ga9b6ab3d0-x86_64.AppImage"
+          "size": 47376888,
+          "sha256": "e914473f1695512e3088eb1174fbc8f246b02ef9d8a116cf3268fb43683d4c6d",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/helion/Helion-1.0.0.0-165-g19b5498b1-x86_64.AppImage"
         },
         {
-          "name": "Helion-1.0.0.0-164-ga9b6ab3d0-x86_64.AppImage.zsync",
+          "name": "Helion-1.0.0.0-165-g19b5498b1-x86_64.AppImage.zsync",
           "kind": "zsync",
-          "size": 162213,
-          "sha256": "dd81f7bd606f3313f68896d155355ba6f1eee82791b03ec68ff014ea9ee36f88",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/helion/Helion-1.0.0.0-164-ga9b6ab3d0-x86_64.AppImage.zsync"
+          "size": 162199,
+          "sha256": "31bd9e40928f2620f6a78c13f8c861d88d56447299fa885599f6fea1a486303a",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/helion/Helion-1.0.0.0-165-g19b5498b1-x86_64.AppImage.zsync"
         },
         {
           "name": "SHA256SUMS",

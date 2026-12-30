@@ -9,7 +9,7 @@ Made automatically by Compilation Center. `index.json` lists the same for progra
 | [Helion](https://github.com/kdmn2/myappimages/releases/tag/helion) | 1.0.0.0-164-ga9b6ab3d0 | 2026-12-29 | A modern fast paced Doom FPS engine |
 | [ironwail](https://github.com/kdmn2/myappimages/releases/tag/ironwail) | 0.8.2-8-gd5979e28.2 | 2026-12-29 | High-performance QuakeSpasm fork |
 | [NBlood](https://github.com/kdmn2/myappimages/releases/tag/nblood) | r14397.2 | 2026-12-29 | Reverse-engineered ports of Build games using EDuke32 engine technology and development principles (NBlood/Rednukem/PCExhumed) |
-| [Nugget-Doom](https://github.com/kdmn2/myappimages/releases/tag/nugget-doom) | nugget-doom-6.1.0-66-g95d26bae | 2026-12-29 | Nugget Doom is a Doom source port forked from Woof! with additional features. |
+| [Nugget-Doom](https://github.com/kdmn2/myappimages/releases/tag/nugget-doom) | nugget-doom-6.1.0-67-g4aa37e18 | 2026-12-30 | Nugget Doom is a Doom source port forked from Woof! with additional features. |
 | [Raze](https://github.com/kdmn2/myappimages/releases/tag/raze) | 1.12pre-26-gfa99ac629.2 | 2026-12-29 | Build engine port backed by GZDoom tech. Currently supports Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage and Powerslave/Exhumed. |
 | [SurrealEngine](https://github.com/kdmn2/myappimages/releases/tag/surrealengine) | nightly.4 | 2026-12-29 | Unreal Engine 1 Reimplementation |
 | [UZDoom](https://github.com/kdmn2/myappimages/releases/tag/uzdoom) | 5.1.0-pre-439-gb3a66d026a | 2026-12-29 | UZDoom is a feature centric port for all Doom engine games, based on GZDoom, adding an advanced renderer and powerful scripting capabilities |

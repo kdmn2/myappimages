@@ -328,17 +328,17 @@
       "name": "UZDoom",
       "description": "UZDoom is a feature centric port for all Doom engine games, based on GZDoom, adding an advanced renderer and powerful scripting capabilities",
       "source": "https://github.com/UZDoom/UZDoom",
-      "version": "5.1.0-pre-439-gb3a66d026a",
-      "commit": "b3a66d026a193af8dd149fa5029240a3f4ab3339",
-      "published": "2026-12-29T10:25:42Z",
+      "version": "5.1.0-pre-441-g8eb3cf0359",
+      "commit": "8eb3cf03598d555323dbaef232319312679d5aa3",
+      "published": "2026-12-31T01:08:09Z",
       "release": "https://github.com/kdmn2/myappimages/releases/tag/uzdoom",
       "files": [
         {
-          "name": "UZDoom-5.1.0-pre-439-gb3a66d026a-x86_64.AppImage",
+          "name": "UZDoom-5.1.0-pre-441-g8eb3cf0359-x86_64.AppImage",
           "kind": "appimage",
           "size": 51202552,
-          "sha256": "ba931f1e356d58f5c9892face4cfd37d282c4dc17def2312c727197e79115b47",
-          "url": "https://github.com/kdmn2/myappimages/releases/download/uzdoom/UZDoom-5.1.0-pre-439-gb3a66d026a-x86_64.AppImage"
+          "sha256": "92e20fc9be396498f2e5eb0641d9db11b7c4490c8f223e168978b0023c5d9c0a",
+          "url": "https://github.com/kdmn2/myappimages/releases/download/uzdoom/UZDoom-5.1.0-pre-441-g8eb3cf0359-x86_64.AppImage"
         },
         {
           "name": "SHA256SUMS",

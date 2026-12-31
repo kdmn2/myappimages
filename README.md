@@ -12,7 +12,7 @@ Made automatically by Compilation Center. `index.json` lists the same for progra
 | [Nugget-Doom](https://github.com/kdmn2/myappimages/releases/tag/nugget-doom) | nugget-doom-6.1.0-67-g4aa37e18 | 2026-12-30 | Nugget Doom is a Doom source port forked from Woof! with additional features. |
 | [Raze](https://github.com/kdmn2/myappimages/releases/tag/raze) | 1.12pre-26-gfa99ac629.2 | 2026-12-29 | Build engine port backed by GZDoom tech. Currently supports Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage and Powerslave/Exhumed. |
 | [SurrealEngine](https://github.com/kdmn2/myappimages/releases/tag/surrealengine) | nightly.4 | 2026-12-29 | Unreal Engine 1 Reimplementation |
-| [UZDoom](https://github.com/kdmn2/myappimages/releases/tag/uzdoom) | 5.1.0-pre-439-gb3a66d026a | 2026-12-29 | UZDoom is a feature centric port for all Doom engine games, based on GZDoom, adding an advanced renderer and powerful scripting capabilities |
+| [UZDoom](https://github.com/kdmn2/myappimages/releases/tag/uzdoom) | 5.1.0-pre-441-g8eb3cf0359 | 2026-12-31 | UZDoom is a feature centric port for all Doom engine games, based on GZDoom, adding an advanced renderer and powerful scripting capabilities |
 | [vkQuake2](https://github.com/kdmn2/myappimages/releases/tag/vkquake2) | 1.5.10-2-gb987602.2 | 2026-12-29 | id Software's Quake 2 v3.21 with mission packs and Vulkan support (Windows, Linux, macOS, FreeBSD, Raspberry Pi 4) |
 | [yquake2](https://github.com/kdmn2/myappimages/releases/tag/yquake2) | QUAKE2_8_81-18-ga23d414e | 2026-12-31 | The Yamagi Quake II client |
 | [yquake2remaster](https://github.com/kdmn2/myappimages/releases/tag/yquake2remaster) | 8.71RR17-123-ge2e65680 | 2026-12-30 | Yamagi Quake II with Q2 Remaster support |

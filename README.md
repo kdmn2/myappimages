@@ -15,4 +15,4 @@ Made automatically by Compilation Center. `index.json` lists the same for progra
 | [UZDoom](https://github.com/kdmn2/myappimages/releases/tag/uzdoom) | 5.1.0-pre-443-g999be266b0 | 2027-01-01 | UZDoom is a feature centric port for all Doom engine games, based on GZDoom, adding an advanced renderer and powerful scripting capabilities |
 | [vkQuake2](https://github.com/kdmn2/myappimages/releases/tag/vkquake2) | 1.5.10-2-gb987602.2 | 2026-12-29 | id Software's Quake 2 v3.21 with mission packs and Vulkan support (Windows, Linux, macOS, FreeBSD, Raspberry Pi 4) |
 | [yquake2](https://github.com/kdmn2/myappimages/releases/tag/yquake2) | QUAKE2_8_81-20-gd84900ac | 2026-12-31 | The Yamagi Quake II client |
-| [yquake2remaster](https://github.com/kdmn2/myappimages/releases/tag/yquake2remaster) | 8.71RR17-142-g250f1d24 | 2027-01-01 | Yamagi Quake II with Q2 Remaster support |
+| [yquake2remaster](https://github.com/kdmn2/myappimages/releases/tag/yquake2remaster) | 8.71RR17-143-g2ff25d7e | 2027-01-02 | Yamagi Quake II with Q2 Remaster support |
